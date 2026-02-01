@@ -1,0 +1,20 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769936094077,
+      "tag": "0000_yummy_bastion",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769937448861,
+      "tag": "0001_outgoing_the_executioner",
+      "breakpoints": true
+    }
+  ]
+}
